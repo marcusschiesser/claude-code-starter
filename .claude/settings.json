@@ -1,0 +1,30 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Read|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "npm run format"
+          }
+        ]
+      }
+    ]
+  },
+  "permissions": {
+    "allow": [
+      "Bash(cd:*)",
+      "Bash(ls:*)",
+      "Bash(node:*)",
+      "Bash(ps:*)",
+      "Bash(npm:*)",
+      "Bash(npx:*)",
+      "Bash(echo:*)",
+      "Bash(git:*)",
+      "Edit:*",
+      "Write:*",
+      "WebSearch"
+    ]
+  }
+}
